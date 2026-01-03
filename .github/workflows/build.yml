@@ -7,10 +7,10 @@ on:
 jobs:
   build:
     env:
-      PROJECT_REPOSITORY: watchexec/watchexec
-      PROJECT_VERSION: v2.3.2
-      PROJECT_PATH: watchexec
-      PROJECT_BIN: watchexec
+      PROJECT_REPOSITORY: tamasfe/taplo
+      PROJECT_VERSION: 0.10.0
+      PROJECT_PATH: taplo
+      PROJECT_BIN: taplo
     strategy:
       matrix:
         os: [ubuntu-24.04, windows-2022]
@@ -77,3 +77,4 @@ jobs:
 
             ${{ env.PROJECT_PATH }}/target/release/${{ env.PROJECT_BIN }}
             ${{ env.PROJECT_PATH }}/target/release/${{ env.PROJECT_BIN }}.exe
+            ${{ env.PROJECT_PATH }}/target/release/*.exe
